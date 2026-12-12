@@ -1,14 +1,14 @@
 # 77 — Whole Is Null.
 
-A lightweight, responsive portfolio website for 77. Built with plain HTML, CSS and JavaScript. No framework, package install or build step is required. No RenderLeaf Studio media or branding assets are used.
+A lightweight, responsive portfolio website for 77. Built with plain HTML, CSS and JavaScript. No framework, package install or build step is required. The official 77 geometric logo is stored in `public/77-logo.svg`. No RenderLeaf Studio logo, thumbnails or showreel are used. Existing portfolio video links are retained.
 
 ## Run locally
 
 Open `index.html` in a browser, or serve the folder with any static web server.
 
-## Add your own logo and showreel
+## Add your own showreel
 
-The header currently uses the text name `77` only. No logo image or favicon is configured. The hero media area is intentionally empty. Add your own logo and showreel when they are ready; do not reuse assets from RenderLeaf Studio.
+The header uses the supplied official 77 geometric logo. The hero showreel area is intentionally empty until you add your own showreel. Do not use the RenderLeaf Studio logo or showreel.
 
 ## Add a project
 
@@ -51,7 +51,7 @@ The category filter is generated from the `category` values in this file. A new 
 - `styles.css`: responsive monochrome design, gallery and glass dock.
 - `src/projects.js`: editable portfolio catalogue.
 - `src/app.js`: category rendering, project viewer and dock state.
-- Your own logo and showreel can be added later; their slots are intentionally empty for now.
+- `public/77-logo.svg`: official 77 geometric logo recreated from the supplied brand mark. The hero showreel slot is intentionally empty.
 
 ## Brand
 
