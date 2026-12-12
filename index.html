@@ -9,7 +9,6 @@
   <meta property="og:description" content="Video editing. Motion design. Visual storytelling.">
   <meta property="og:type" content="website">
   <title>77 — Whole Is Null.</title>
-  <link rel="icon" type="image/svg+xml" href="./public/77-mark.svg">
   <link rel="stylesheet" href="./styles.css">
   <script src="./src/projects.js" defer></script>
   <script src="./src/app.js" defer></script>
@@ -19,7 +18,6 @@
 
   <header class="site-header">
     <a class="brand" href="#home" aria-label="77 home">
-      <img class="brand-mark" src="./public/77-mark.svg" alt="">
       <span class="brand-name">77</span>
     </a>
     <a class="header-contact" href="mailto:77.wholeisnull@gmail.com">
@@ -37,11 +35,8 @@
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-video-wrap" aria-hidden="true">
-        <video class="hero-video" autoplay muted loop playsinline preload="metadata">
-          <source src="https://raw.githubusercontent.com/adrenlabs/RenderLeaf-Studio/main/public/showreel.mp4" type="video/mp4">
-        </video>
-      </div>
+      <!-- Showreel placeholder: add your own video here later. -->
+      <div class="hero-video-wrap" aria-hidden="true"></div>
       <div class="hero-vignette" aria-hidden="true"></div>
       <div class="hero-content">
         <div class="eyebrow"><span class="eyebrow-mark"></span> 77 / INDEPENDENT VISUAL STUDIO</div>
@@ -67,7 +62,7 @@
         <p>A selection of edits and motion pieces.<br>Choose a category, then open a project.</p>
       </div>
       <div class="project-grid" id="projectGrid" aria-live="polite"></div>
-      <p class="empty-state" id="emptyState" hidden>No projects in this category yet.</p>
+      <p class="empty-state" id="emptyState" hidden>Portfolio updates will appear here.</p>
     </section>
 
     <section class="about-section section-shell" id="about">
@@ -100,7 +95,7 @@
   </main>
 
   <footer class="site-footer">
-    <a class="footer-brand" href="#home"><img src="./public/77-mark.svg" alt=""><span>77</span></a>
+    <a class="footer-brand" href="#home"><span>77</span></a>
     <span>© <span id="year">2026</span> 77 STUDIO</span>
     <a href="mailto:77.wholeisnull@gmail.com">GET IN TOUCH ↗</a>
   </footer>
@@ -126,7 +121,7 @@
 
   <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
     <div class="dialog-top">
-      <div class="dialog-brand"><img src="./public/77-mark.svg" alt=""><span>77</span></div>
+      <div class="dialog-brand"><span>77</span></div>
       <button class="dialog-close" id="dialogClose" type="button" aria-label="Close project">×</button>
     </div>
     <div class="dialog-media" id="dialogMedia">
