@@ -1,10 +1,14 @@
 # 77 — Whole Is Null.
 
-A lightweight, responsive portfolio website for 77. Built with plain HTML, CSS and JavaScript. No framework, package install or build step is required.
+A lightweight, responsive portfolio website for 77. Built with plain HTML, CSS and JavaScript. No framework, package install or build step is required. No RenderLeaf Studio media or branding assets are used.
 
 ## Run locally
 
 Open `index.html` in a browser, or serve the folder with any static web server.
+
+## Add your own logo and showreel
+
+The header currently uses the text name `77` only. No logo image or favicon is configured. The hero media area is intentionally empty. Add your own logo and showreel when they are ready; do not reuse assets from RenderLeaf Studio.
 
 ## Add a project
 
@@ -39,7 +43,7 @@ The category filter is generated from the `category` values in this file. A new 
 - YouTube embed: `https://www.youtube.com/embed/VIDEO_ID`.
 - Google Drive embed: `https://drive.google.com/file/d/FILE_ID/preview`.
 - Instagram embed: `https://www.instagram.com/reel/REEL_ID/embed/`. Instagram may restrict embeds for some visitors; keep the original post URL in `link` so the viewer can open it directly.
-- Keep large video files on a video host. The site loads a hosted showreel and project thumbnails rather than bundling video files in the repository.
+- Keep large video files on a video host. The hero showreel area is intentionally empty until you add your own showreel.
 
 ## Files
 
@@ -47,7 +51,7 @@ The category filter is generated from the `category` values in this file. A new 
 - `styles.css`: responsive monochrome design, gallery and glass dock.
 - `src/projects.js`: editable portfolio catalogue.
 - `src/app.js`: category rendering, project viewer and dock state.
-- `public/77-mark.svg`: geometric 77 mark.
+- Your own logo and showreel can be added later; their slots are intentionally empty for now.
 
 ## Brand
 
